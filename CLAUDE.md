@@ -1,0 +1,2 @@
+- always read the @MEMORY.md document to keep track of the project
+- always update the @TODO.md file to keep track of the project status and update any other relevant documents
